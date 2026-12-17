@@ -1,0 +1,7 @@
+snapshot/
+restored/
+local/
+20??-??-??/
+output/
+.env
+__pycache__/
