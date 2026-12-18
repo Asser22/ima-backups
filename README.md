@@ -12,3 +12,7 @@ python3 backup.py restore snapshot restored
 ```
 
 The input is a flat directory of CSV files. Create and restore take a new destination name. Verification detects changed, missing and additional CSV files. The manifest records checksums and provides no encryption or authentication. Store real snapshots in private storage. The included example is fictional.
+
+## Tests
+
+Run `python3 -m unittest -v` from the repository root. The tests use temporary files and fictional examples.

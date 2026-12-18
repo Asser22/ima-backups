@@ -5,3 +5,8 @@ local/
 output/
 .env
 __pycache__/
+
+# Only sample CSV files belong in version control.
+*.csv
+!examples/**/*.csv
+!examples/*.csv

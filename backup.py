@@ -2,7 +2,6 @@
 import argparse
 import hashlib
 import json
-import os
 import shutil
 import tempfile
 from pathlib import Path
@@ -29,7 +28,7 @@ def verify(folder):
         raise ValueError("Snapshot contents differ from the SHA-256 manifest.")
 
 def copy_snapshot(source, target, restore):
-    if target.exists():
+    if target.exists() or target.is_symlink():
         raise ValueError("Choose a new destination directory.")
     if restore:
         verify(source)
